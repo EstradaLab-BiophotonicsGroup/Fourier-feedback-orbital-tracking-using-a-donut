@@ -1,1 +1,0 @@
-Simulation configurations and scripts organized according to the parameter being investigated. Keeping these separate from the core implementation makes it easier to reproduce individual simulation conditions.
