@@ -9,7 +9,7 @@ Here, we extend a Fourier-based feedback approach commonly implemented with Gaus
 
 Folders content description
 
-Code files/ It contains custom scripts (phyton) for data analysis.
+Code/ It contains custom scripts (phyton) for data analysis.
 
 Data/ It contains datasets in .txt format to reproduce figures in the paper. 
 
